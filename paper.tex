@@ -1,21 +1,28 @@
 \documentclass[12pt,a4paper]{article}
-\usepackage[hmargin=26mm,top=23mm,bottom=24mm]{geometry}
+\usepackage[hmargin=27mm,top=23mm,bottom=25mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,fontspec,unicode-math,microtype,tikz}
 \usepackage[hidelinks]{hyperref}
 \setmainfont{Times New Roman}\setmathfont{texgyretermes-math.otf}
-\setlength{\parskip}{6bp}\setlength{\parindent}{1.15em}
-\setlength{\emergencystretch}{2em}\raggedbottom\widowpenalty=6500\clubpenalty=6500
-\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
+\setlength{\emergencystretch}{2em}
 \newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{corollary}[theorem]{Corollary}\newtheorem{proposition}[theorem]{Proposition}
 \newcommand{\Z}{\mathbb Z}\newcommand{\N}{\mathbb N}\newcommand{\card}[1]{\lvert #1\rvert}
 \hypersetup{pdftitle={Bounded directed spheres in Borel graphs with universal connectivity},pdfauthor={Zirun Nie},pdflang={en}}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\raggedbottom
+\widowpenalty=6500
+\clubpenalty=6500
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
 \begin{document}
 \begin{center}
-{\fontsize{19bp}{23bp}\selectfont\bfseries Bounded directed spheres in Borel graphs with universal connectivity\par}
-\vspace{6pt}{\large Zirun Nie\par}{\small Qiuzhen College, Tsinghua University\par}\vspace{3pt}Version 2, 12 December 2026\quad (first posted 6 December 2026)
+{\fontsize{19bp}{23bp}\selectfont\bfseries Bounded directed spheres in Borel graphs\\ with universal connectivity\par}
+\vspace{6pt}{\large Zirun Nie\par}
+{\small Qiuzhen College, Tsinghua University\par}
+\vspace{3pt}Version 2.0, 12 December 2026\quad (first posted 6 December 2026)
 \end{center}
-\noindent\textbf{Abstract.} In a directed graph of constant in- and out-degree \(d\ge2\), let \(s_+\) and \(s_-\) be the uniform bounds on the number of vertices reachable in exactly \(n\) forward and backward steps. If \(s_+\le 2d\), or if both bounds are below \(3d\), the underlying undirected graph has at most quadratic growth. The power two is optimal. At \(s_+=2d+1\) and \(s_-=3d\) there are \(d\) homeomorphisms of Cantor space giving an acyclic directed graph whose connectedness relation is universal among countable Borel equivalence relations. For two generators the sharp pair is therefore \(5,6\). The main step is a finite-cut argument for a time-dependent sequence of permutations. It controls entrances into a region using only the number of points inside that can leave. The results sharpen the negative answer to Wei Dai's directed growth question.
+\noindent\textbf{Abstract.}
+In a directed graph of constant in- and out-degree \(d\ge2\), let \(s_+\) and \(s_-\) be the uniform bounds on the number of vertices reachable in exactly \(n\) forward and backward steps. If \(s_+\le 2d\), or if both bounds are below \(3d\), the underlying undirected graph has at most quadratic growth. The power two is optimal. At \(s_+=2d+1\) and \(s_-=3d\) there are \(d\) homeomorphisms of Cantor space giving an acyclic directed graph whose connectedness relation is universal among countable Borel equivalence relations. For two generators the sharp pair is therefore \(5,6\). The main step is a finite-cut argument for a time-dependent sequence of permutations. It controls entrances into a region using only the number of points inside that can leave. The results sharpen the negative answer to Wei Dai's directed growth question.
 
 \section{Exact lengths and weak connectivity}
 
