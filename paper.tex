@@ -102,7 +102,7 @@ Start the walk at time zero. For each step in the undirected walk choose an orie
 
 If \(s_+<2d\), there are no edges of \(H\). Taking \(q(n)=1\) gives the first line of Theorem~\ref{th:threshold}. With the two-sided bound \(3d-1\), at most two rows can reach any given column by Lemma~\ref{lem:tails} applied to the row sizes. Each such row supplies at most one neighbor. The degree of \(H\) is therefore at most two, so \(q(n)=2n+1\) works. This proves the third line with \(k=s_+\) in Lemma~\ref{lem:lift}.
 
-\section{Controlling one-way transitions}\label{sec:flux}
+\section{Bounds on one-way transitions}\label{sec:flux}
 
 Assume now just the forward bound \(2d\). A column in any edge has exactly \(d\) members, since the two columns together fit inside one forward set. For adjacent \(B,C\), let
 \[
@@ -176,7 +176,7 @@ A forward walk first uses powers of \(P\), then powers of \(Q\), with either par
 
 These partitions already show that quadratic growth in Theorem~\ref{th:threshold} is attained. On \(\Z\) take consecutive \(d\)-point blocks for \(\mathcal P\), and their shifts by one for \(\mathcal Q\). Each block meets two blocks of the other partition. At level zero each pair of consecutive integers can be traversed in at most two undirected steps. Indeed they share a block, and one may use any power from \(0\) through \(d-1\) in either half of the construction by crossing the relevant level and coming back. Thus the radius-\(n\) ball around \((0,0)\) contains all \((u,j)\) with \(2|u|+|j|\le n\). Taking identical partitions gives linear growth and sphere size \(d\) at positive lengths.
 
-\section{The critical construction}\label{sec:theta}
+\section{Partition construction at the critical bound}\label{sec:theta}
 
 Fix two arbitrary permutations \(a,b\) of a set \(X\). We build partitions in which every \(P\)-block has size \(d\) and meets two \(Q\)-blocks, one of size \(d\) and one of size \(d+1\). Every \(Q\)-block will meet at most three \(P\)-blocks. By Lemma~\ref{lem:strip} these requirements give the pair \(2d+1,3d\).
 
@@ -245,7 +245,7 @@ is compact, metrizable, zero-dimensional and has no isolated points, hence is ho
 
 Select one place of \(L\), height zero and \(2\)-adic coordinate zero. Undirected walks between points of this section return to the same height, so their total signed change in the final coordinate is zero. The section therefore realizes the universal shift relation. A point of the shift marking just the identity group element has a free orbit. Words of length at most \(r\) in the free generators give exponentially many distinct points within undirected distance \(C_d r\) of its image, by the bounded walks above. Finally, starting at height \(-1\), one step can fill a whole edge block and two further steps fill both incident vertex blocks. This realizes \(2d+1\) endpoints. Backwards from height \(2\) at a pole, two steps fill its vertex block and the next fills the three incident edge blocks. This realizes \(3d\) endpoints and completes the proof of Theorem~\ref{th:construction}.
 
-\section{A stationary measure changes the answer}
+\section{Restrictions imposed by a stationary measure}
 Let $T_1,\ldots,T_d$ be Borel automorphisms of $X$ and $\lambda_i>0$ with $\sum_i\lambda_i=1$. A probability measure $\mu$ is stationary if $\mu=\sum_i\lambda_i(T_i)_*\mu$. Assume also that the generated countable group acts nonsingularly, so the saturation of a null set is null. Every common invariant probability measure satisfies both conditions. Here $B_n^+(x)$ denotes the ball for the positive generators alone.
 
 \begin{theorem}\label{measure}
@@ -271,7 +271,7 @@ In the compact example all generators increase the finite height by one and pres
 For permutation presentations, \texttt{SphereMain} proves the quadratic bounds from exact-length sphere caps, including the moving coordinates, the cut inequality and the passage back to the undirected ball. For the two-sided case Lean uses \(2(n+1)\) for the column ball and a common cap for the two directions. For arbitrary input permutations \texttt{two\_colors} verifies the graph on twelve places per base point at integer heights, its bounds five and six, acyclicity and the orbit equivalence. The matching decomposition, higher-degree examples, Borel, topological and measure arguments are in the text.
 
 \section*{Acknowledgment}
-Zirun Nie asked for sharp answers to open problems and formal checks. Astra, the GPT-6-family assistant in OpenAI Codex, helped develop and check the initial manuscript. For this revision Astra proved the cut inequality, built the sharp examples, checked the literature and wrote the text and Lean proofs.
+I asked for sharp answers to open problems and formal checks. Astra, an AI assistant from OpenAI, helped develop and check the initial manuscript. For this revision Astra proved the cut inequality, built the sharp examples, checked the literature and wrote the text and Lean proofs. The model belonged to the GPT-6 family.
 
 \begin{thebibliography}{9}
 \bibitem{tianyuan} G. Barmpalias et al., \emph{Open problems in computability theory and descriptive set theory}, Sect.~13 (W. Dai), Problem~44, \href{https://arxiv.org/abs/2507.03972}{arXiv:2507.03972}.
